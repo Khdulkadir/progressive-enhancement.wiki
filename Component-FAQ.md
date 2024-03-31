@@ -1,15 +1,26 @@
 # Beschrijving
 FAQ is een onderdeel van een pagina waarbij de lezer antwoorden en informatie kan vinden op vragen die vaak gesteld worden door gebruikers. Vaak zijn de antwoorden ingeklapt om ruimte te besparen. Pas als de vraag de gebruiker aantrekt en erop klikt, klapt het antwoord uit.
 
-# Schetsen
+# Laag 1 (HTML)
 
+## Breakdownschets
 
-# Bouwen
+## Bouwen
 
-## Laag 1 (HTML)
+## Testen
 
-## Laag 2 (CSS)
+# Laag 2 (CSS)
 
-## Laag 3 (CSS+JS)
+## Breakdownschets
 
-# Testen
+## Bouwen
+
+## Testen
+
+# Laag 3 (CSS+JS)
+
+## Breakdownschets
+
+## Bouwen
+
+## Testen
