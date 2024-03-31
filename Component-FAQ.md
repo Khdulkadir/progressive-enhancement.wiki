@@ -21,20 +21,53 @@ Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in 
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers was het resultaat identiek en werkte het goed.
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed.
 
 # Laag 2 (CSS)
 
-## Breakdownschets
-
 ## Bouwen
 
+Ik heb de huisstijl toegepast door kleuren, fonts en borders te geven. 
+```
+			details {
+				border: 1px solid black;
+				padding: 10px;
+				width: fit-content;
+				border-radius: 10px;
+				margin-top: 10px
+			}
+
+			details summary {
+				cursor: pointer;
+				display: flex;
+				align-items: center;
+				&::before {
+					content: "+";
+					font-size: 30px;
+					margin-right: 10px;
+					height: fit-content;
+					line-height: 0;
+				}
+			}
+```
+Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de laatste 5 jaar.
+
 ## Testen
+
+Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
 
 # Laag 3 (CSS+JS)
 
-## Breakdownschets
-
 ## Bouwen
 
+Als laagste laag heb ik, om de ux te verbeteren, de + veranderd naar een - wanneer de <details> uitgeklapt is.
+
+```
+			details[open] summary:before {
+				transform: rotate(45deg);
+			}
+```
+
+Rotate is een relatief nieuwe CSS property en kan bij mensen die met verouderde browsers surfen niet goed toegepast worden.
 ## Testen
+Ik heb de derde laag getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
