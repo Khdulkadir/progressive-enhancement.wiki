@@ -124,13 +124,11 @@ Ik heb het menu in- en uitklapbaar gemaakt met css en js.
 ```
 <script type="module">
 			/* Schrijf hier eventueel je client-side JavaScript */
-    // Get the button and the nav elements
     const menuBtn = document.getElementById('menu-button');
     const nav = document.getElementById('menu');
 	const close = document.getElementById('close');
 
     
-    // Add click event listener to the button
     menuBtn.addEventListener('click', function() {
         // Toggle the 'active' class on the nav element
         nav.classList.toggle('active');
