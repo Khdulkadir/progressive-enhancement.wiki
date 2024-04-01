@@ -1,5 +1,5 @@
 # Beschrijving
-Switch is een onderdeel van een pagina waarbij de lezer antwoorden en informatie kan vinden op vragen die vaak gesteld worden door gebruikers. Vaak zijn de antwoorden ingeklapt om ruimte te besparen. Pas als de vraag de gebruiker aantrekt en erop klikt, klapt het antwoord uit.
+Switch is een soort knop, waarop de gebruiker kan klikken. De switch kan ervoor zorgen dat een element schakelt tussen twee toestanden
 
 # Laag 1 (HTML)
 
@@ -7,47 +7,68 @@ Switch is een onderdeel van een pagina waarbij de lezer antwoorden en informatie
 
 ## Bouwen
 
-Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in de summary tag:
+Voor deze laag heb ik alleen de de input checkbox gebruikt, wat de basis is voor een switch.
 ```
-<details>
-			<summary>
-				<h2>Moet ik al kunnen coderen?</h2>
-			</summary>
-				<p>
-					Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je wel al voorkennis hebt, is dat alleen maar goed, dan kunnen we je helpen je skills te verbeteren en te verdiepen in de stof.
-				</p>
-		</details>
+<label class="switch">
+			<input type="checkbox">
+			<div class="slider"></div>
+		</label>
 ```
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed.
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. De checkbox is de basis van de switch dus het ziet er niet uit als een switch maar geeft functioneel wel hetzelfde effect. Alle browsers in de laatste 15 jaar ondersteunen de checkbox input.
 
 # Laag 2 (CSS)
 
 ## Bouwen
 
-Ik heb de huisstijl toegepast door kleuren, fonts en borders te geven. 
+Ik heb de checkbox de weergave van een switch en user feedback gegeven met CSS. 
 ```
-			details {
-				border: 1px solid black;
-				padding: 10px;
-				width: fit-content;
-				border-radius: 10px;
-				margin-top: 10px
+			.switch {
+			position: relative;
+			display: inline-block;
+			width: 80px;
+			height: 35px;
 			}
 
-			details summary {
-				cursor: pointer;
-				display: flex;
-				align-items: center;
-				&::before {
-					content: "+";
-					font-size: 30px;
-					margin-right: 10px;
-					height: fit-content;
-					line-height: 0;
-				}
+			.switch input {
+			visibility: hidden;
+			}
+
+			.slider {
+			position: absolute;
+			cursor: pointer;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-color: #a8a8a8;
+			transition: 0.3s;
+			border-radius: 50px;
+			}
+
+			.slider:before {
+			position: absolute;
+			content: "";
+			height: 28px;
+			width: 28px;
+			left: 4px;
+			bottom: 4px;
+			background-color: white;
+			transition: 0.3s;
+			border-radius: 50%;
+			}
+
+			input:checked + .slider {
+			background-color: #2196F3;
+			}
+
+			input:checked + .slider:before {
+			left: 45px;
+			content: "aan";
+			font-size: 13px;
+			text-align: center;
 			}
 ```
 Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de laatste 5 jaar.
@@ -60,14 +81,16 @@ Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). 
 
 ## Bouwen
 
-Als laagste laag heb ik, om de ux te verbeteren, de + veranderd naar een - wanneer de <details> uitgeklapt is.
-
+Ik heb de switch verbeterd door er 
 ```
-			details[open] summary:before {
-				transform: rotate(45deg);
-			}
+border-radius
 ```
+en
+```
+transition
+```
+aan de css toe te voegen.
 
-Rotate is een relatief nieuwe CSS property en kan bij mensen die met verouderde browsers surfen niet goed toegepast worden.
 ## Testen
-Ik heb de derde laag getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
+
+Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
