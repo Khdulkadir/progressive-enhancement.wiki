@@ -21,7 +21,7 @@ Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in 
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed.
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven.
 
 # Laag 2 (CSS)
 
@@ -54,7 +54,7 @@ Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de 
 
 ## Testen
 
-Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
+Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven met daarbij de css styling. Als flex niet ondersteund wordt, wordt dat omgezet naar block.
 
 # Laag 3 (CSS+JS)
 
@@ -69,5 +69,6 @@ Als laagste laag heb ik, om de ux te verbeteren, de + veranderd naar een - wanne
 ```
 
 Rotate is een relatief nieuwe CSS property en kan bij mensen die met verouderde browsers surfen niet goed toegepast worden.
+
 ## Testen
-Ik heb de derde laag getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
+Ik heb de derde laag getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht. Als de rotate niet ondersteund wordt door de browser, dan blijft het element in zijn originele staat.
