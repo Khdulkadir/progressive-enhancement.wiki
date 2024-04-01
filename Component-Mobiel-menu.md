@@ -34,53 +34,37 @@ Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclu
 
 Ik heb het menu de huisstijl en feedback gegeven.
 ```
-			.switch {
-			position: relative;
-			display: inline-block;
-			width: 80px;
-			height: 35px;
+			nav {
+				background-color: lightgreen;
+				padding: 0;
+				width: fit-content;
 			}
 
-			.switch input {
-			visibility: hidden;
+			ul {
+				padding: 0;
 			}
 
-			.slider {
-			position: absolute;
-			cursor: pointer;
-			top: 0;
-			left: 0;
-			right: 0;
-			bottom: 0;
-			background-color: #a8a8a8;
-			transition: 0.3s;
-			border-radius: 50px;
+			li {
+				list-style: none;
+				padding: 0;
 			}
+			
 
-			.slider:before {
-			position: absolute;
-			content: "";
-			height: 28px;
-			width: 28px;
-			left: 4px;
-			bottom: 4px;
-			background-color: white;
-			transition: 0.3s;
-			border-radius: 50%;
-			}
-
-			input:checked + .slider {
-			background-color: #2196F3;
-			}
-
-			input:checked + .slider:before {
-			left: 45px;
-			content: "aan";
-			font-size: 13px;
-			text-align: center;
+			li a {
+				font-weight: 700;
+				font-family: Arial, Helvetica, sans-serif;
+				text-decoration: none;
+				color: darkblue;
+				width: 100%;
+				padding: 10px 20px;
+				display: block;
+				&:hover {
+					color: lightgreen;
+					background-color: darkblue;
+				}
 			}
 ```
-Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de laatste 5 jaar.
+Al deze CSS is redelijk simpel en ondersteund door alle browsers.
 
 ## Testen
 
@@ -90,7 +74,7 @@ Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). 
 
 ## Bouwen
 
-Ik heb de switch verbeterd door er 
+Ik heb het menu in- en uitklapbaar gemaakt. 
 ```
 border-radius
 ```
