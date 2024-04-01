@@ -118,7 +118,11 @@ Ik heb het menu in- en uitklapbaar gemaakt met css en js.
 			}
 			/* Hint: kijk eens naar :target */
 		</style>
-		<script type="module">
+		
+```
+
+```
+<script type="module">
 			/* Schrijf hier eventueel je client-side JavaScript */
     // Get the button and the nav elements
     const menuBtn = document.getElementById('menu-button');
