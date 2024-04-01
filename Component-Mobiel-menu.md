@@ -74,15 +74,71 @@ Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). 
 
 ## Bouwen
 
-Ik heb het menu in- en uitklapbaar gemaakt. 
+Ik heb het menu in- en uitklapbaar gemaakt met css en js. 
 ```
-border-radius
+			nav {
+				background-color: lightgreen;
+				padding: 0;
+				width: fit-content;
+				position: fixed;
+				left: 100%;
+				height: 100vh;
+				z-index: 1;
+			}
+			.active {
+				left: 0;
+			}
+
+			ul {
+				padding: 0;
+			}
+			
+			li {
+				list-style: none;
+				padding: 0;
+			}
+			
+
+			li a {
+				font-weight: 700;
+				font-family: Arial, Helvetica, sans-serif;
+				text-decoration: none;
+				color: darkblue;
+				width: 100%;
+				padding: 10px 0;
+				display: block;
+				&:hover {
+					color: lightgreen;
+					background-color: darkblue;
+				}
+			}
+
+			svg {
+				cursor: pointer;
+			}
+			/* Hint: kijk eens naar :target */
+		</style>
+		<script type="module">
+			/* Schrijf hier eventueel je client-side JavaScript */
+    // Get the button and the nav elements
+    const menuBtn = document.getElementById('menu-button');
+    const nav = document.getElementById('menu');
+	const close = document.getElementById('close');
+
+    
+    // Add click event listener to the button
+    menuBtn.addEventListener('click', function() {
+        // Toggle the 'active' class on the nav element
+        nav.classList.toggle('active');
+    });
+
+	    close.addEventListener('click', function() {
+        // Toggle the 'active' class on the nav element
+        nav.classList.toggle('active');
+    });
+			/* Hint: dit component kan volledig met CSS, maar met JS kun je 'm helemaal afmaken */
+		</script>
 ```
-en
-```
-transition
-```
-aan de css toe te voegen.
 
 ## Testen
 
