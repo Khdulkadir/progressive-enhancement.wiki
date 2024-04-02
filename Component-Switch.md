@@ -4,7 +4,8 @@ Switch is een soort knop, waarop de gebruiker kan klikken. De switch kan ervoor 
 # Laag 1 (HTML)
 
 ## Breakdownschets
-
+![20240402_095343](https://github.com/Khdulkadir/progressive-enhancement/assets/144004145/fbf81786-8007-48c5-b251-ffdb30101e0a)
+Ik heb gebruik gemaakt van details en summary.
 ## Bouwen
 
 Voor deze laag heb ik alleen de de input checkbox gebruikt, wat de basis is voor een switch.
