@@ -19,7 +19,7 @@ Voor deze laag heb ik alleen de de input checkbox gebruikt, wat de basis is voor
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. De checkbox is de basis van de switch dus het ziet er niet uit als een switch maar geeft functioneel wel hetzelfde effect. Alle browsers in de laatste 15 jaar ondersteunen de checkbox input.
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. De checkbox is de basis van de switch dus het ziet er niet uit als een switch maar geeft functioneel wel hetzelfde effect. Alle browsers in de laatste 15 jaar ondersteunen de checkbox input. 
 
 # Laag 2 (CSS)
 
