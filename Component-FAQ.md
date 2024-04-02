@@ -25,7 +25,7 @@ Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in 
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven.
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven. | Getest met ipad mini: Als :before (met de + icoon) niet ondersteund wordt, dan wordt de standaard ::marker getoond.
 
 # Laag 2 (CSS)
 
