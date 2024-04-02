@@ -5,6 +5,9 @@ Een mobiel menu is een menu die speciaal gemaakt is voor gebruikers op kleinere 
 
 ## Breakdownschets
 
+![20240402_095339](https://github.com/Khdulkadir/progressive-enhancement/assets/144004145/e580bdc0-d513-4663-9a75-8d27ad57e8db)
+
+Ik heb gebruikgemaakt van ul en li.
 ## Bouwen
 
 Voor deze laag heb ik alleen de nav, ul en li elementen gemaakt voor de basis van het menu.
