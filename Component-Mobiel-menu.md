@@ -147,4 +147,4 @@ Ik heb het menu in- en uitklapbaar gemaakt met css en js.
 
 ## Testen
 
-Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht.
+Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht op deze browsers. Maar op oudere apparaten werkt het gebruiken van Javascript niet goed, waardoor het menu niet uitklapt.
