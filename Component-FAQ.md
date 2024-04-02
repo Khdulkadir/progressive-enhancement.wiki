@@ -25,8 +25,7 @@ Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in 
 
 ## Testen
 
-Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven. | Getest met ipad mini: Als :before (met de + icoon) niet ondersteund wordt, dan wordt de standaard ::marker getoond.
-
+Ik heb de code getest in Firefox, Chrome en Edge. In alledrie de browsers (inclusief mobiel) was het resultaat identiek en werkte het goed. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven.
 # Laag 2 (CSS)
 
 ## Bouwen
@@ -58,7 +57,7 @@ Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de 
 
 ## Testen
 
-Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven met daarbij de css styling. Als flex niet ondersteund wordt, wordt dat omgezet naar block.
+Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven met daarbij de css styling. Als flex niet ondersteund wordt, wordt dat omgezet naar block. | Getest met Safari op ipad mini: Nesting wordt niet ondersteund, de css met nesting wordt genegeerd.
 
 # Laag 3 (CSS+JS)
 
