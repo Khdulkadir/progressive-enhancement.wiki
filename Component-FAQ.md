@@ -5,6 +5,10 @@ FAQ is een onderdeel van een pagina waarbij de lezer antwoorden en informatie ka
 
 ## Breakdownschets
 
+![20240402_095347](https://github.com/Khdulkadir/progressive-enhancement/assets/144004145/e8528b71-8cc5-47c6-8a8a-7c5a62870535)
+
+Ik heb gebruik gemaakt van details en summary.
+
 ## Bouwen
 
 Voor deze laag heb ik alleen de details element gemaakt, met daarin de vraag in de summary tag:
