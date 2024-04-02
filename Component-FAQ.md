@@ -58,6 +58,8 @@ Al deze CSS is redelijk simpel en ondersteund door alle browsers in minimaal de 
 ## Testen
 
 Ik heb de nieuwe CSS code getest in Firefox, Edge en Chrome (inclusief mobiel). De code werkt goed en zoals verwacht. Als de details of summary element niet ondersteund wordt door een browser, dan wordt alle inhoud als alleen tekst weergegeven met daarbij de css styling. Als flex niet ondersteund wordt, wordt dat omgezet naar block. | Getest met Safari op ipad mini: Nesting wordt niet ondersteund, de css met nesting wordt genegeerd.
+![20240402_100343](https://github.com/Khdulkadir/progressive-enhancement/assets/144004145/d9ecb8af-a77d-453a-bdf0-168d81d1fa8b)
+
 
 # Laag 3 (CSS+JS)
 
